@@ -34,6 +34,13 @@ data = {p.stem: 'data:image/webp;base64,' + encode(p) for p in sorted(assets.glo
 data['wasm'] = encode(assets / 'race.wasm')
 scripts = ['geometry.js', 'scene.js', 'shaders.js', 'renderer.js', 'audio.js', 'game.js']
 html = (src/'shell.html').read_text().replace('/*__CSS__*/', (src/'style.css').read_text())
-html = html.replace('/*__DATA__*/', 'const assets=' + json.dumps(data, separators=(',', ':')) + ';')
+html = html.replace('[game.js](https://github.com/user-attachments/files/35939008/game.js)[Uploading renderer.js…]()
+[race.cpp](https://github.com/user-attachments/files/35939010/race.cpp)
+[geometry.js](https://github.com/user-attachments/files/35939009/geometry.js)
+/*__DATA__*/', 'const assets=' + json.dumps(data, separators=(',', ':')) + ';')
 html = html.replace('/*__GAME__*/', '\n'.join((src / p).read_text() for p in scripts))
 (root/'Play.html').write_text(html)
+
+
+[audio.js](https://github.com/user-attachments/files/35939007/audio.js)
+
