@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101214"><title>Nitro Four — Underground Racing</title><style>/*__CSS__*/</style></head>
+<body>
+<canvas id="world" aria-label="3D race viewport"></canvas>
+<main id="garage">
+ <header class="mast"><div class="mark"><i class="slashes"></i>NITRO <em>FOUR</em></div><div class="mast-right"><button class="ghost sound" aria-label="Toggle engine sound">Sound on</button><button class="icon full" aria-label="Toggle full screen" title="Full screen">⛶</button></div></header>
+ <section class="hero"><div class="crew-art"></div><div class="hero-type"><div class="eyeline"><i></i> Underground racing</div><h1>NITRO<br><span>FOUR</span></h1></div></section>
+ <div class="paddock"><section><div class="section-head"><h2>Choose your driver</h2><span>4-car grid</span></div><div id="drivers" role="group" aria-label="Driver selection"></div></section>
+ <section class="route-sec"><div class="section-head"><h2>Choose your route</h2><span>Sprint</span></div><div class="route-row" role="group" aria-label="Track selection">
+ <button class="route chosen" data-map="0" aria-pressed="true"><span class="route-drawing"><canvas width="92" height="55" id="trace0"></canvas></span><span><strong>Midnight Docks</strong><small>Night city · 2.64 km</small></span><i></i></button>
+ <button class="route" data-map="1" aria-pressed="false"><span class="route-drawing desert"><canvas width="92" height="55" id="trace1"></canvas></span><span><strong>Red Mesa Run</strong><small>Day desert · 3.16 km</small></span><i></i></button>
+ </div><button id="start" class="action" disabled>Loading garage <b>↗</b></button></section></div>
+ <footer><span><kbd>W A S D</kbd> or <kbd>↑ ↓ ← →</kbd> drive</span><span><kbd>Shift</kbd> nitro</span><span><kbd>Space</kbd> handbrake</span><span><kbd>C</kbd> camera</span><span><kbd>V</kbd> look back</span><span><kbd>Esc</kbd> pause</span></footer>
+</main>
+<div id="hud" hidden>
+ <div class="race-info"><div class="hud-line"><i class="slashes"></i><b id="tracklabel"></b></div><div class="race-pos"><small>POS</small><strong id="pos">4</strong><span>/ 4</span></div><div id="ranklist"></div></div>
+ <div class="timing"><div class="clockrow"><div><small>RACE TIME</small><b id="timer">00:00.00</b></div><button id="pause" class="icon" aria-label="Pause race">Ⅱ</button></div><div class="distance"><span id="progress"></span></div><small id="remaining"></small></div>
+ <div id="radio" role="status"><img id="radio-face" alt=""><div><small id="speaker"></small><b id="quip"></b></div></div>
+ <div class="driving"><div class="telemetry"><span id="gear">N</span><b id="speed">000</b><small>KM/H</small></div><div class="nitro-row"><b>N₂O</b><div><i id="fuel"></i></div></div></div>
+ <div class="sector-map"><canvas id="radar" width="185" height="88"></canvas></div>
+ <div class="count" id="count"></div><div id="impact"></div>
+ <div class="touch"><div><button data-key="ArrowLeft" aria-label="Steer left">◀</button><button data-key="ArrowRight" aria-label="Steer right">▶</button></div><div><button data-key="ShiftLeft">N₂O</button><button data-key="ArrowDown">Brake</button><button data-key="ArrowUp">Gas</button></div></div>
+</div>
+<div id="overlay" hidden><section class="modal"><div class="eyeline"><i></i><span id="modal-kicker"></span></div><h2 id="modal-title"></h2><div id="modal-content"></div><div class="modal-buttons"><button id="primary" class="action"></button><button id="restart" class="secondary">Restart race</button><button id="exit" class="secondary">Garage</button></div></section></div>
+<p id="error" role="alert" hidden></p>
+<script>/*__DATA__*/</script>
+<script>/*__GAME__*/</script></body></html>
