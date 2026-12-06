@@ -1,0 +1,8 @@
+Code and original procedural artwork: MIT License, copyright 2026.
+Permission is granted, free of charge, to use, copy, modify, merge, publish,
+distribute, sublicense and sell this software, provided this notice is included.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+Porsche, Mercedes, Audi and BMW are trademarks of their respective owners.
+This is an unofficial prototype with original stylized art, fictional game
+performance values, and no affiliation with or endorsement by those companies.
